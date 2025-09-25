@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Editkaro.in — Portfolio (Compact Preview)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="compact-preview">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Editkaro<span>.in</span></a>
+      <nav class="top-controls">
+        <div class="filters" id="filters"></div>
+        <div class="search-wrap">
+          <input id="search" type="search" placeholder="Search by title or tag...">
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Showcasing video editing & creative work</h1>
+        <p>Short-form, long-form, gaming edits, football highlights, eCommerce ads, documentary style, color grading, anime edits and more.</p>
+        <div class="hero-cta">
+          <button id="showAll" class="btn">View All Work</button>
+          <a class="btn ghost" href="#contact">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio container">
+      <div id="controls-bar" class="controls-bar">
+        <div class="summary">Showing <span id="shownCount">0</span> of <span id="totalCount">0</span></div>
+        <div class="sort">
+          <select id="sortSelect">
+            <option value="default">Sort: Recommended</option>
+            <option value="newest">Newest</option>
+            <option value="title">Title (A–Z)</option>
+          </select>
+        </div>
+      </div>
+      <div id="grid" class="grid"></div>
+      <div class="bottom-cta">
+        <button id="loadMore" class="btn outline">Load more</button>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <div class="contact-card">
+        <h3>Hire Editkaro.in</h3>
+        <p>Send us a message — we handle concept → editing → deliverables.</p>
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Your name" required />
+          <input type="email" id="email" placeholder="Email address" required />
+          <textarea id="message" rows="4" placeholder="Project details"></textarea>
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-panel">
+      <button class="lightbox-close" id="lbClose">✕</button>
+      <div class="lightbox-content">
+        <video id="lbVideo" controls playsinline></video>
+        <div class="lb-meta">
+          <h3 id="lbTitle"></h3>
+          <div id="lbTags" class="tags"></div>
+          <p id="lbDesc" class="desc"></p>
+        </div>
+      </div>
+    </div>
+    <div class="lightbox-backdrop" id="lbBackdrop"></div>
+  </div>
+
+  <footer class="site-footer container">
+    <div class="footer-inner">
+      <div>Editkaro.in — Portfolio demo</div>
+      <div class="footer-links">
+        <a href="#contact">Contact</a>
+        <a href="#" id="downloadBtn">Download Portfolio (ZIP)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
